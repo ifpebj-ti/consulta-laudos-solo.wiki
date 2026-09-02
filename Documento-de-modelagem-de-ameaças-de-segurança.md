@@ -10,7 +10,7 @@ DOCUMENTO DE MODELAGEM DE AMEAÇAS DE SEGURANÇA
 
 Fase de Aplicação: Design de Software / Arquitetura
 
-## 1. Etapa 1: Projeto (Design)
+## Etapa 1: Projeto (Design)
 
 ### 1.1. Descrição Geral e Contexto do Sistema
 
@@ -55,7 +55,7 @@ O Sistema de Gestão e Emissão de Laudos de Análise de Solo visa informatizar 
                   +-----------------------------------+
 ```
 
-## 2. Etapa 2: Quebrar (Análise de Ameaças com STRIDE)
+## Etapa 2: Quebrar (Análise de Ameaças com STRIDE)
 
 Seguindo a matriz de aplicabilidade de ameaças do modelo STRIDE para cada elemento do DFD:
  * Entidade Externa: Spoofing, Repudiation
