@@ -1,5 +1,3 @@
-# Guia de Boas Práticas - Consulta Laudos Solo
-
 Bem-vindo ao Guia de Boas Práticas do projeto **Consulta Laudos Solo**. Este documento centraliza as diretrizes arquiteturais, padrões de código e fluxos de trabalho que devem ser seguidos por todos os desenvolvedores para garantir a manutenibilidade, escalabilidade e qualidade do software.
 
 ---
